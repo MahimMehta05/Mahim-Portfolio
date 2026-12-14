@@ -257,3 +257,5 @@ h1 em { margin-left: clamp(28px, 6vw, 82px); color: var(--gold); font-style: nor
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; }
 }
+
+.button[hidden] { display: none; }
