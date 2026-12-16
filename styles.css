@@ -288,11 +288,11 @@ h1 em { margin-left: clamp(28px, 6vw, 82px); color: var(--gold); font-style: nor
   .ambient-logo-row { animation: none !important; }
 }
 
-
 @media (max-width: 800px) {
   .ambient-logo-field { inset-inline: 0; opacity: 0.44; }
 }
 
 @media (max-width: 540px) {
   .ambient-logo-field { inset: 82px 0 145px; opacity: 0.38; }
+  .hero::after { right: 0; }
 }
