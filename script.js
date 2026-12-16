@@ -175,6 +175,34 @@ function renderEducation() {
   });
 }
 
+function setupTooltips() {
+  const sectionNames = new Map($$("main section[id]").map((section) => [section.id, section.querySelector("h1, h2")?.textContent.trim() || section.id]));
+  const tooltipFor = (element) => {
+    if (element.matches(".menu-toggle")) return element.getAttribute("aria-expanded") === "true" ? "Close the navigation menu" : "Open the navigation menu";
+    if (element.matches(".menu-close")) return "Close the navigation menu";
+    if (element.matches(".theme-toggle")) return `Switch to ${element.getAttribute("aria-pressed") === "true" ? "light" : "dark"} theme`;
+    if (element.matches(".form-submit")) return "Open your email app with this message ready to send";
+    if (element.matches("[data-email-link]")) return "Open an email to Mahim";
+    if (element.matches(".resume-link")) return "Download Mahim’s resume";
+    if (element.matches(".project-link")) return `Open the ${element.closest(".project-card")?.querySelector("h3")?.textContent || "project"} repository`;
+    if (element.matches(".menu-panel a")) return `Jump to ${sectionNames.get(element.hash.slice(1)) || element.textContent.trim()}`;
+    if (element.matches("[target='_blank']")) {
+      const label = (element.getAttribute("aria-label") || element.textContent.replace(/↗|→/g, "").trim()).replace(/^open\s+/i, "");
+      return `Open ${label || "profile"} in a new tab`;
+    }
+    if (element.matches(".brand, [data-footer-name]")) return "Return to the top of the page";
+    if (element.hash === "#main") return "Skip to page content";
+    if (element.hash && sectionNames.has(element.hash.slice(1))) return `Jump to ${sectionNames.get(element.hash.slice(1))}`;
+    return element.getAttribute("aria-label") || element.textContent.replace(/↗|→/g, "").trim() || "Open this option";
+  };
+  const addTooltip = (element) => {
+    const hint = tooltipFor(element);
+    element.dataset.tooltip = hint;
+    element.title = hint;
+  };
+  $$("a, button").forEach(addTooltip);
+}
+
 function setupMenu() {
   const menu = $("#site-menu");
   const toggle = $(".menu-toggle");
@@ -184,6 +212,10 @@ function setupMenu() {
     menu.setAttribute("aria-hidden", String(!open));
     toggle.setAttribute("aria-expanded", String(open));
     toggle.querySelector(".sr-only").textContent = open ? "Close navigation menu" : "Open navigation menu";
+    toggle.dataset.tooltip = open ? "Close the navigation menu" : "Open the navigation menu";
+    toggle.title = toggle.dataset.tooltip;
+    close.dataset.tooltip = "Close the navigation menu";
+    close.title = close.dataset.tooltip;
     document.body.classList.toggle("menu-open", open);
   };
   toggle.addEventListener("click", () => setOpen(toggle.getAttribute("aria-expanded") !== "true"));
@@ -202,6 +234,8 @@ function setupTheme() {
     const dark = document.documentElement.dataset.theme === "dark";
     button.setAttribute("aria-pressed", String(dark));
     label.textContent = dark ? "Switch to light theme" : "Switch to dark theme";
+    button.dataset.tooltip = label.textContent;
+    button.title = label.textContent;
     icon.textContent = dark ? "☼" : "☾";
   };
   updateLabel();
@@ -288,4 +322,5 @@ setupTheme();
 setupHeader();
 setupResume();
 setupContactForm();
+setupTooltips();
 loadGithubActivity();
