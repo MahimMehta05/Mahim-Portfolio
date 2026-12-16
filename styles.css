@@ -301,6 +301,8 @@ h1 em { margin-left: clamp(28px, 6vw, 82px); color: var(--gold); font-style: nor
 .site-header .menu-toggle[data-tooltip]::after,
 .menu-close[data-tooltip]::after,
 .round-link[data-tooltip]::after { left: auto; right: 0; transform: translateY(5px); }
+.site-header .menu-toggle[data-tooltip]::after,
+.menu-close[data-tooltip]::after { top: calc(100% + 11px); bottom: auto; transform: translateY(-5px); }
 .site-header .menu-toggle[data-tooltip]:hover::after,
 .site-header .menu-toggle[data-tooltip]:focus-visible::after,
 .menu-close[data-tooltip]:hover::after,
