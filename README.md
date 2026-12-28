@@ -1,3 +1,10 @@
-# About Me
+# Mahim Mehta — Portfolio
 
-I’m Mahim Mehta, an MCA student at PES University with an interest in software development, continuous learning, and engaging with the technology community. I’m building a strong foundation in core technical concepts through study and projects.
+Static personal portfolio built with plain HTML, CSS, and JavaScript. No frameworks, build step, or dependencies.
+
+## Files
+
+- `index.html` — semantic markup and content
+- `styles.css` — flat high-contrast stylesheet (`Space Grotesk` + `IBM Plex Mono`)
+- `script.js` — copy-to-clipboard button, `mailto:` contact form, and optional GitHub contribution count refresh
+- `profile-photo.jpg` — portrait image
