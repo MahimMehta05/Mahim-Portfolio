@@ -1,254 +1,296 @@
 <!doctype html>
-<html lang="en" data-theme="dark">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    <meta name="theme-color" content="#0b1020" />
+    <meta name="theme-color" content="#f4f3ef" />
     <meta
       name="description"
-      content="Mahim Mehta — MCA student and software developer interested in continuous learning and building useful software."
+      content="Mahim Mehta — MCA student at PES University in Bengaluru building Python CLI tools and offline-first web applications."
     />
-    <title>Mahim Mehta | Software Developer</title>
+    <title>Mahim Mehta</title>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
-      href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+      href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@400;500;600;700&display=swap"
       rel="stylesheet"
     />
-    <link rel="stylesheet" href="styles.css?v=8" />
+    <link rel="stylesheet" href="styles.css" />
     <script src="script.js" defer></script>
   </head>
   <body>
     <a class="skip-link" href="#main">Skip to content</a>
 
     <header class="site-header">
-      <a class="brand" href="#hero" aria-label="Mahim Mehta, home">
-        <span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>
-        <span data-bind="name">Mahim Mehta</span>
-      </a>
-      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="site-menu">
-        <span class="menu-toggle-label">MENU</span>
-        <span class="menu-icon" aria-hidden="true"><i></i><i></i></span>
-        <span class="sr-only">Open navigation menu</span>
-      </button>
+      <div class="header-inner">
+        <a class="brand" href="#top" aria-label="Mahim Mehta, top of page">
+          <span class="brand-full">Mahim Mehta</span>
+          <span class="brand-short" aria-hidden="true">MM</span>
+        </a>
+        <nav class="site-nav" aria-label="Main navigation">
+          <a href="#about">About</a>
+          <a href="#projects">Projects</a>
+          <a href="#education">Education</a>
+          <a href="#contact">Contact</a>
+        </nav>
+      </div>
     </header>
 
-    <div class="menu-backdrop" id="site-menu" aria-hidden="true">
-      <button class="menu-close" type="button" aria-label="Close navigation menu">×</button>
-      <nav class="menu-panel" aria-label="Main navigation">
-        <a href="#coding-activity">Coding Activity</a>
-        <a href="#milestones">Hackathons &amp; Community</a>
-        <a href="#projects">Projects</a>
-        <a href="#education">Education</a>
-        <a href="#experience">Experience</a>
-        <a href="#contact">Contact</a>
-      </nav>
-      <div class="menu-bottom">
-        <div class="menu-socials" id="menu-socials"></div>
-        <button class="theme-toggle" type="button" aria-pressed="false">
-          <span class="theme-icon" aria-hidden="true">☾</span>
-          <span class="theme-label">Switch to dark theme</span>
-        </button>
-      </div>
-    </div>
-
     <main id="main">
-      <section class="hero section-wrap" id="hero" aria-labelledby="hero-title">
-        <div class="hero-grid" aria-hidden="true"></div>
-        <div class="ambient-logo-field" aria-hidden="true">
-          <div class="ambient-logo-row ambient-logo-row-one">
-            <div class="ambient-logo-set">
-              <span class="ambient-logo"><span class="ambient-mark mark-github">GH</span>GitHub</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-linkedin">in</span>LinkedIn</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-leetcode">LC</span>LeetCode</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-hackerrank">H</span>HackerRank</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-gmail">M</span>Gmail</span>
-            </div>
-            <div class="ambient-logo-set" aria-hidden="true">
-              <span class="ambient-logo"><span class="ambient-mark mark-github">GH</span>GitHub</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-linkedin">in</span>LinkedIn</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-leetcode">LC</span>LeetCode</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-hackerrank">H</span>HackerRank</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-gmail">M</span>Gmail</span>
-            </div>
-          </div>
-          <div class="ambient-logo-row ambient-logo-row-two">
-            <div class="ambient-logo-set">
-              <span class="ambient-logo"><span class="ambient-mark mark-leetcode">LC</span>LeetCode</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-gmail">M</span>Gmail</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-github">GH</span>GitHub</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-hackerrank">H</span>HackerRank</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-linkedin">in</span>LinkedIn</span>
-            </div>
-            <div class="ambient-logo-set" aria-hidden="true">
-              <span class="ambient-logo"><span class="ambient-mark mark-leetcode">LC</span>LeetCode</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-gmail">M</span>Gmail</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-github">GH</span>GitHub</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-hackerrank">H</span>HackerRank</span>
-              <span class="ambient-logo"><span class="ambient-mark mark-linkedin">in</span>LinkedIn</span>
-            </div>
-          </div>
-        </div>
-        <div class="hero-content">
-          <p class="eyebrow hero-eyebrow" data-bind="role">MCA STUDENT · SOFTWARE DEVELOPMENT</p>
-          <h1 id="hero-title"><span data-name-first>Mahim</span><em data-name-last>Mehta</em></h1>
-          <p class="hero-headline" data-bind="headline">Learning, building, and growing through software.</p>
-          <p class="hero-tagline" data-bind="tagline">
-            MCA student at PES University, focused on continuous learning and a strong foundation in core technical concepts.
+      <section class="hero wrap" id="top" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="meta-label">MCA Student · Bengaluru, IN</p>
+          <h1 id="hero-title">Mahim Mehta</h1>
+          <p class="hero-lead">
+            I build small, self-contained software tools in Python and vanilla web technologies—currently a CLI assignment tracker and an offline habit tracker.
           </p>
           <div class="hero-actions">
-            <a class="button button-primary" href="#projects">View projects <span aria-hidden="true">↗</span></a>
-            <a class="button button-outline resume-link" href="assets/resume.pdf" hidden download>
-              <span aria-hidden="true">↓</span> Download resume
+            <a class="btn btn-primary" href="#projects">Projects</a>
+            <a class="btn btn-secondary" href="mailto:mahim.mehta2025@gmail.com">Email</a>
+          </div>
+        </div>
+        <figure class="hero-photo-frame">
+          <img
+            src="profile-photo.jpg"
+            alt="Portrait of Mahim Mehta"
+            width="1087"
+            height="1446"
+          />
+        </figure>
+      </section>
+
+      <section class="section wrap" id="about" aria-labelledby="about-title">
+        <div class="section-head">
+          <span class="section-num">01</span>
+          <h2 id="about-title">About</h2>
+        </div>
+        <div class="about-grid">
+          <div class="about-prose">
+            <p>
+              I am pursuing a Master of Computer Applications (MCA) at PES University in Bengaluru after completing a B.Sc. in Computer Science from GGTU.
+            </p>
+            <p>
+              Most of my code so far is focused on standard-library Python, CLI state modeling, unit testing, and plain HTML/CSS/JS tools that run offline without a backend or framework.
+            </p>
+          </div>
+          <dl class="spec-list">
+            <div>
+              <dt>Languages</dt>
+              <dd>Python, JavaScript, HTML, CSS</dd>
+            </div>
+            <div>
+              <dt>Tooling</dt>
+              <dd>Git, GitHub, unittest, Tkinter, Service Workers</dd>
+            </div>
+            <div>
+              <dt>Degree</dt>
+              <dd>MCA, PES University (Expected 2028)</dd>
+            </div>
+            <div>
+              <dt>Location</dt>
+              <dd>Bengaluru, Karnataka, India</dd>
+            </div>
+          </dl>
+        </div>
+      </section>
+
+      <section class="section wrap" id="projects" aria-labelledby="projects-title">
+        <div class="section-head">
+          <span class="section-num">02</span>
+          <h2 id="projects-title">Projects</h2>
+        </div>
+
+        <div class="project-list">
+          <article class="project-card">
+            <div class="project-top">
+              <span class="meta-label">01 / Python · CLI</span>
+              <span class="project-scope">PESU · UQ26CA651A</span>
+            </div>
+            <h3>Assignment Submission Tracker</h3>
+            <dl class="project-details">
+              <div>
+                <dt>Problem</dt>
+                <dd>
+                  Posts assignments, records student submissions, grades marks, and classifies deadline status (On Time, Late, Pending, Expired) directly from the terminal.
+                </dd>
+              </div>
+              <div>
+                <dt>Structure</dt>
+                <dd>
+                  <code>tracker.py</code> handles in-memory state, timestamp validation, and grading rules; <code>main.py</code> provides the 6-option CLI menu; <code>test_tracker.py</code> and <code>test_menu.py</code> cover 16 <code>unittest</code> cases.
+                </dd>
+              </div>
+              <div>
+                <dt>Stack</dt>
+                <dd>Python 3.9+, Standard Library, unittest</dd>
+              </div>
+            </dl>
+            <div class="project-links">
+              <a
+                class="text-link"
+                href="https://github.com/MahimMehta05/NXTAssignment"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub repository
+              </a>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-top">
+              <span class="meta-label">02 / Python · Web App</span>
+              <span class="project-scope">Daymark</span>
+            </div>
+            <h3>Habit Tracker</h3>
+            <dl class="project-details">
+              <div>
+                <dt>Problem</dt>
+                <dd>
+                  Tracks daily habits, streaks, and weekly/monthly/yearly completion charts locally with no account, server, or internet requirement after first load.
+                </dd>
+              </div>
+              <div>
+                <dt>Structure</dt>
+                <dd>
+                  Installable web edition built with <code>index.html</code>, <code>app.js</code>, <code>styles.css</code>, <code>manifest.webmanifest</code>, and <code>service-worker.js</code>; optional Windows desktop edition via <code>daymark_desktop.pyw</code> using Tkinter.
+                </dd>
+              </div>
+              <div>
+                <dt>Stack</dt>
+                <dd>Python, Tkinter, HTML, CSS, JavaScript, Service Worker</dd>
+              </div>
+            </dl>
+            <div class="project-links">
+              <a
+                class="text-link"
+                href="https://mahimmehta05.github.io/habit-tracker/"
+                target="_blank"
+                rel="noreferrer"
+              >
+                Live app
+              </a>
+              <a
+                class="text-link"
+                href="https://github.com/MahimMehta05/habit-tracker"
+                target="_blank"
+                rel="noreferrer"
+              >
+                GitHub repository
+              </a>
+            </div>
+          </article>
+        </div>
+
+        <div class="forks-row">
+          <span class="meta-label">Forks / Experiments</span>
+          <p>
+            <strong>Sound Relay App</strong> — Fork of <code>krxt-io/sound-relay-app</code> for routing Windows PC audio to remote browser listeners or multiple local playback devices.
+            <a
+              class="inline-link"
+              href="https://github.com/MahimMehta05/sound-relay-app"
+              target="_blank"
+              rel="noreferrer"
+            >
+              Repository
             </a>
-            <a class="button button-text" href="#contact">Contact me <span aria-hidden="true">↗</span></a>
-          </div>
-        </div>
-
-        <div class="about-block">
-          <p class="eyebrow">ABOUT ME</p>
-          <h2>A bit about what I do</h2>
-          <p class="about-copy" data-bind="about">
-            I’m Mahim Mehta, an MCA student at PES University with an interest in software development, continuous learning, and engaging with the technology community. I’m building a strong foundation in core technical concepts through study and projects.
           </p>
-          <div class="highlights-block">
-            <p class="eyebrow">QUICK HIGHLIGHTS</p>
-            <ul class="highlight-list" id="highlights-list"></ul>
-          </div>
+        </div>
+
+        <div class="activity-row">
+          <span class="meta-label">GitHub Activity</span>
+          <p class="activity-stat">
+            <strong id="github-count">40</strong> contributions in the last 12 months
+          </p>
+          <a
+            class="text-link"
+            href="https://github.com/MahimMehta05"
+            target="_blank"
+            rel="noreferrer"
+          >
+            github.com/MahimMehta05
+          </a>
         </div>
       </section>
 
-      <section class="section-wrap section-block coding-section" id="coding-activity" aria-labelledby="coding-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">[ OPEN SOURCE &amp; CODE ACTIVITY ]</p>
-            <h2 id="coding-title">Coding Activity</h2>
-          </div>
-          <p class="section-intro">Recent problem-solving and contributions across GitHub and LeetCode.</p>
+      <section class="section wrap" id="education" aria-labelledby="education-title">
+        <div class="section-head">
+          <span class="section-num">03</span>
+          <h2 id="education-title">Education</h2>
         </div>
-        <div class="activity-grid">
-          <article class="activity-card">
-            <div class="card-heading-row">
-              <div>
-                <p class="eyebrow">OPEN SOURCE</p>
-                <h3>GitHub Contributions</h3>
-              </div>
-              <a class="round-link" data-social="github" href="https://github.com/MahimMehta05" target="_blank" rel="noreferrer" aria-label="Open GitHub profile">↗</a>
-            </div>
-            <div class="stat-pair">
-              <div><span class="stat-label">FEATURED PROJECTS</span><strong>4</strong></div>
-              <div><span class="stat-label">LAST 12 MONTHS</span><strong id="github-total">—</strong></div>
-            </div>
-            <div class="heatmap-label-row"><span>Contribution activity</span><span>Less <i class="heat-legend" aria-hidden="true"></i> More</span></div>
-            <div class="heatmap-scroll"><div class="heatmap" id="github-heatmap" role="img" aria-label="GitHub contributions over the last year"></div></div>
-            <p class="activity-note" id="github-note">Loading public GitHub contributions…</p>
-            <a class="card-footer-link" data-social="github" href="https://github.com/MahimMehta05" target="_blank" rel="noreferrer">View GitHub profile <span>→</span></a>
+        <div class="education-list">
+          <article class="education-row">
+            <span class="meta-label">In progress · 2028</span>
+            <h3>Master of Computer Applications (MCA)</h3>
+            <p>PES University, Bengaluru</p>
           </article>
-
-          <article class="activity-card">
-            <div class="card-heading-row">
-              <div>
-                <p class="eyebrow">PROBLEM SOLVING</p>
-                <h3>LeetCode Stats</h3>
-              </div>
-              <a class="round-link" data-social="leetcode" href="https://leetcode.com/u/MahimMehta05/" target="_blank" rel="noreferrer" aria-label="Open LeetCode profile">↗</a>
-            </div>
-            <div class="leetcode-stats">
-              <div class="stat-primary"><span class="stat-label">PROBLEMS SOLVED</span><strong>—</strong></div>
-              <div><span class="stat-label">EASY</span><strong>—</strong></div>
-              <div><span class="stat-label">MEDIUM</span><strong>—</strong></div>
-              <div><span class="stat-label">HARD</span><strong>—</strong></div>
-            </div>
-            <div class="leetcode-placeholder">
-              <span class="placeholder-symbol" aria-hidden="true">⌁</span>
-              <span>Visit the public profile for current activity and statistics.</span>
-            </div>
-            <p class="activity-note">No solved-problem totals are currently available on the public profile.</p>
-            <a class="card-footer-link" data-social="leetcode" href="https://leetcode.com/u/MahimMehta05/" target="_blank" rel="noreferrer">View LeetCode profile <span>→</span></a>
+          <article class="education-row">
+            <span class="meta-label">Completed</span>
+            <h3>B.Sc. Computer Science</h3>
+            <p>GGTU</p>
           </article>
         </div>
       </section>
 
-      <section class="section-wrap section-block milestones-section" id="milestones" aria-labelledby="milestones-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">005 / MILESTONES</p>
-            <h2 id="milestones-title">Hackathons &amp; Community</h2>
-          </div>
-        </div>
-        <div class="empty-state"><span class="empty-index">01</span><p>No milestones listed yet.</p><span class="empty-line"></span></div>
-      </section>
-
-      <section class="section-wrap section-block projects-section" id="projects" aria-labelledby="projects-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">003 / SELECTED WORKS</p>
-            <h2 id="projects-title">Featured Projects</h2>
-          </div>
-          <p class="section-intro">A few projects, experiments, and tools from my GitHub.</p>
-        </div>
-        <div class="project-grid" id="project-grid"></div>
-      </section>
-
-      <section class="section-wrap section-block education-section" id="education" aria-labelledby="education-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">ACADEMIC FOUNDATION</p>
-            <h2 id="education-title">Education &amp; Qualifications</h2>
-          </div>
-          <p class="section-intro">Computer applications and computer science.</p>
-        </div>
-        <div class="education-list" id="education-list"></div>
-      </section>
-
-      <section class="section-wrap section-block experience-section" id="experience" aria-labelledby="experience-title">
-        <div class="section-heading">
-          <div>
-            <p class="eyebrow">004 / PROFESSIONAL JOURNEY</p>
-            <h2 id="experience-title">Experience</h2>
-          </div>
-        </div>
-        <div class="empty-state"><span class="empty-index">01</span><p>No professional experience listed yet.</p><span class="empty-line"></span></div>
-      </section>
-
-      <section class="section-wrap section-block contact-section" id="contact" aria-labelledby="contact-title">
-        <div class="section-heading contact-heading">
-          <div>
-            <p class="eyebrow">006 / GET IN TOUCH</p>
-            <h2 id="contact-title">Let’s Connect</h2>
-          </div>
+      <section class="section wrap contact-section" id="contact" aria-labelledby="contact-title">
+        <div class="section-head">
+          <span class="section-num">04</span>
+          <h2 id="contact-title">Contact</h2>
         </div>
         <div class="contact-grid">
-          <div class="contact-copy">
-            <p class="eyebrow">START A CONVERSATION</p>
-            <h3>Have a project or idea?</h3>
-            <p data-bind="contact-copy">I’m interested in software development, learning from new challenges, and connecting with the technology community. Let’s build something useful together.</p>
-            <a class="email-link" data-email-link href="mailto:mahim.mehta2025@gmail.com">EMAIL <span data-bind="email">mahim.mehta2025@gmail.com</span> <span aria-hidden="true">↗</span></a>
-            <div class="contact-meta">
-              <div><span class="eyebrow">LOCATION</span><p data-bind="location">Bengaluru, Karnataka, India</p></div>
-              <div><span class="eyebrow">CONNECT ONLINE</span><div id="contact-socials" class="contact-socials"></div></div>
+          <div class="contact-info">
+            <p class="contact-lead">
+              For internships, project feedback, or direct questions, send an email or use the form.
+            </p>
+            <div class="email-block">
+              <a class="email-address" href="mailto:mahim.mehta2025@gmail.com">
+                mahim.mehta2025@gmail.com
+              </a>
+              <button class="btn btn-small" id="copy-email" type="button">
+                Copy email
+              </button>
             </div>
+            <p class="copy-status" id="copy-status" role="status" aria-live="polite"></p>
+            <dl class="spec-list compact">
+              <div>
+                <dt>Location</dt>
+                <dd>Bengaluru, Karnataka, India</dd>
+              </div>
+              <div>
+                <dt>Links</dt>
+                <dd class="social-links">
+                  <a href="https://github.com/MahimMehta05" target="_blank" rel="noreferrer">GitHub</a>
+                  <a href="https://www.linkedin.com/in/mahim-mehta-060577381/" target="_blank" rel="noreferrer">LinkedIn</a>
+                  <a href="https://leetcode.com/u/MahimMehta05/" target="_blank" rel="noreferrer">LeetCode</a>
+                  <a href="https://www.instagram.com/mr_jainlike/" target="_blank" rel="noreferrer">Instagram</a>
+                </dd>
+              </div>
+            </dl>
           </div>
+
           <form class="contact-form" id="contact-form">
-            <p class="eyebrow">YOUR DETAILS</p>
-            <label for="visitor-name">Name</label>
-            <input id="visitor-name" name="name" autocomplete="name" required />
-            <label for="visitor-email">Email</label>
-            <input id="visitor-email" name="email" type="email" autocomplete="email" required />
-            <label for="visitor-message">Message</label>
-            <textarea id="visitor-message" name="message" rows="5" required></textarea>
-            <button class="button button-primary form-submit" type="submit">Send message <span aria-hidden="true">↗</span></button>
-            <p class="form-note">Your email app will open with the message ready to send.</p>
+            <div class="field">
+              <label for="visitor-name">Name</label>
+              <input id="visitor-name" name="name" type="text" autocomplete="name" required />
+            </div>
+            <div class="field">
+              <label for="visitor-email">Email</label>
+              <input id="visitor-email" name="email" type="email" autocomplete="email" required />
+            </div>
+            <div class="field">
+              <label for="visitor-message">Message</label>
+              <textarea id="visitor-message" name="message" rows="5" required></textarea>
+            </div>
+            <button class="btn btn-primary form-submit" type="submit">Send via email app</button>
           </form>
         </div>
       </section>
     </main>
 
     <footer class="site-footer">
-      <a class="footer-monogram" href="#hero" data-footer-name>MAHIM</a>
-      <div class="footer-bottom">
-        <span>Designed &amp; developed by <strong data-bind="name">Mahim Mehta</strong></span>
-        <span>© <span id="current-year">2026</span> All rights reserved.</span>
+      <div class="footer-inner">
+        <span>Mahim Mehta · Bengaluru</span>
+        <span>© <span id="current-year">2026</span></span>
       </div>
     </footer>
   </body>
